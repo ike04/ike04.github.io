@@ -6,3 +6,4 @@ pubmatic.com, 158357, RESELLER, 5d62403b186f2ace
 video.unrulymedia.com, 5444561541445527220, RESELLER, 29bc7d05d309e1bc
 xandr.com, 8449, RESELLER
 facebook.com, 1662661412271886, DIRECT, c3e20eee3f780d68
+facebook.com, 921062483122223, RESELLER, c3e20eee3f780d68
